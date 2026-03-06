@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Define o conjunto de caracteres como UTF-8 (permite acentuação corretamente) -->
+             <meta charset="UTF-8">
+	           <meta name="author" content="Gabriel Rodrigues Mamede">    
+             <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+
+  <!-- Define o título que aparece na aba do navegador -->
+  <title>AuQMia | PetShop</title>
+
+  <!-- Importa o arquivo CSS externo para estilizar a página -->
+  <link rel="stylesheet" href="css/estilo_petshop.css">
+  <link rel="icon" type="image/x-icon" href="imagem/soap-bubbles-cartoon-by-Vexels.png">
+</head>
+<body>
+
+  <!-- Título principal da página -->
+  <header>
+  <h2 id="titulo">PetShop AuQMia</h2><br>
+  <p><h4 id="subtitulo">- Aqui seu cão sai um gato! -</h4></p>
+  </header>
+
+  <!-- Menu de navegação principal -->
+  <nav>
+    <ul class="menu">
+      <!-- Link para a página inicial carregando dentro do frame "principal" -->
+      <li><a href="conteudo.html" target="principal">Página Inicial</a></li>
+
+      <!-- Link para a página de cadastro de animais -->
+      <li><a href="cadastro_animais.html" target="principal">Cadastro de Animais</a></li>
+
+      <li>
+        <a href="#">Loja</a>
+        <ul class="submenu">
+          <h5>
+            <li><a href="loja_higiene.html">Higiene</a></li>
+            
+          </h5>
+        </ul>
+      </li>
+
+      <!-- Link fictício para serviços -->
+      <li><a href="#servicos">Serviços</a></li>
+
+      <!-- Link fictício para contato -->
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  
+  <!-- Banner com imagem externa -->
+  <center>
+  <img id="banner" 
+       src="imagem/banho.jpg"
+       alt="Imagem de um gato e um cachorro se preparando para o banho">
+  </center>
+
+  <!-- Caixa branca com conteúdo informativo principal -->
+  <div style="background: white; padding: 20px; border-radius: 10px;">
+
+    <!-- Subtítulo da seção -->
+    <h3>🐾 Nossos Cuidados</h3>
+
+    <!-- Parágrafos explicativos -->
+    <p>Oferecemos o melhor para o seu animal de estimação em todas as etapas da vida.</p>
+    <p>Nossos profissionais são treinados em comportamento animal positivo.</p>
+    <p>Utilizamos produtos de higiene dermatologicamente testados.</p>
+    <p>O ambiente é climatizado para garantir o conforto térmico do pet.</p>
+    <p>Venha nos visitar e comprove o nosso padrão de qualidade superior.</p>
+
+    <!-- Lista de serviços oferecidos -->
+    <h3 id="servicos">🛁 Serviços Oferecidos</h3>
+    <ul>
+      <li>Banho e Tosa</li>
+      <li>Consulta Veterinária</li>
+      <li>Vacinação</li>
+      <li>Hospedagem</li>
+      <li>Adestramento</li>
+    </ul>
+    
+      <!-- Tabela simples com horários -->
+    <h3>⏰ Horário de Funcionamento</h3>
+    
+    <table class="tabela-horario">
+      <tr>
+        <th>Dia da Semana</th>
+        <th>Horário de Atendimento</th>
+        <th>Observações</th>
+      </tr>
+
+      <tr>
+        <td>Segunda a Sexta</td>
+        <td>08:00 às 18:00</td>
+        <td>Atendimento normal</td>
+      </tr>
+
+      <tr>
+        <td>Sábado</td>
+        <td>08:00 às 14:00</td>
+        <td>Horário reduzido</td>
+      </tr>
+
+      <tr>
+        <td>Domingo</td>
+        <td>Fechado</td>
+        <td>Apenas emergências</td>
+      </tr>
+    </table>
+
+    <!-- Formulário simples de contato -->
+    <h3 id="contato">📩 Fale Conosco</h3>
+    <form>
+      <!-- Campo para o nome do cliente -->
+      <label>Nome:</label><br>
+      <input type="text" id="nome" name="nome"><br><br>
+
+      <!-- Campo para o e-mail -->
+      <label>Email:</label><br>
+      <input type="email" name="email"><br><br>
+
+      <label>WhatsApp:</label><br>
+      <input type="tel" name="whatsapp" placeholder="(31) 9xxxx-xxxx"><br><br>
+
+      <!-- Caixa de texto para mensagem -->
+      <label>Mensagem:</label><br>
+      <textarea rows="4" cols="40"></textarea><br><br>
+
+      <!-- Botão de envio -->
+      <button type="submit">Enviar</button>
+
+      <!-- Códigos Unicode (Ícones utilizados:
+        &#x1F43E;  🐾 Pegadas de animal 
+        &#x23F0;   ⏰ Relógio
+        &#x1F4E9;  📩 Envelope com seta -->
+
+    </form>
+
+  </div>
+
+  <!-- Rodapé da página -->
+  <footer id="rodape">
+    <!-- Texto de direitos autorais -->
+    <!-- Teclado Numérico: Alt + 0169  Notebook: Alt Gr + C    --> 
+    <!-- Mapa de Caracteres: Windows + R   Digite: charmap-->
+    <p>© 2026 - PetShop AuQMia | Desenvolvido na PROZ para fins educacionais</p>
+  </footer>    
+
+</body> 
+</html>
